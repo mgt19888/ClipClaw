@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security issue
+    url: https://github.com/mgt19888/ClipClaw/security
+    about: Please report vulnerabilities through GitHub Security Advisories when available.
